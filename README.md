@@ -1,57 +1,48 @@
-# 📊 Sales Performance Analysis
+# 📈 Revenue Seasonality & Product Mix Analysis
 
-## 📌 Project Overview
-This project analyzes historical sales data to identify revenue trends, seasonality patterns, and top-performing products. The objective is to generate actionable business insights that can support strategic decision-making.
+## 📌 Business Context
+Shopee-based floristry supply business operating in Indonesia.
 
----
-
-## 🎯 Business Problem
-How can we analyze sales data to:
-- Identify revenue trends over time?
-- Detect seasonality patterns?
-- Determine top-performing products?
-- Improve revenue optimization strategy?
+Revenue shows strong seasonal spikes aligned with graduation and event-driven demand.
 
 ---
 
-## 🛠 Tools & Technologies
-- Python (Pandas, NumPy)
-- Data Visualization (Matplotlib / Seaborn)
-- SQL (for data querying, if applicable)
-- Excel (initial data review)
+## 🎯 Business Questions
+- What drives revenue during baseline vs peak periods?
+- Are customized products or supply items the growth engine?
+- How should the business prioritize strategic focus?
 
 ---
 
-## 📊 Analysis Process
-1. Data Cleaning & Preprocessing  
-2. Exploratory Data Analysis (EDA)  
-3. Revenue Trend Analysis  
-4. Product Performance Analysis  
-5. Business Insights & Recommendations  
+## 🛠 Methodology
+- Monthly revenue trend analysis
+- Revenue concentration analysis
+- Base vs peak product mix comparison
+- Structural demand pattern assessment
+
+Tools: Excel (Pivot Tables), SQL (data inspection)
 
 ---
 
-## 🔎 Key Insights
-- Revenue shows strong growth trend in Q4.
-- Top 20% of products contribute to majority of revenue.
-- Weekend sales outperform weekdays by a significant margin.
+## 🔍 Key Findings
+
+1. Revenue is seasonal but structurally stable  
+2. No single product dominates revenue (diversified structure)  
+3. Peak growth driven by volume expansion  
+4. Business organically evolved into floristry supply specialist  
 
 ---
 
-## 📈 Business Recommendations
-- Increase inventory before peak seasonal periods.
-- Focus marketing budget on high-margin top-performing products.
-- Optimize low-performing product categories.
+## 📊 Strategic Impact
+- Validated current business direction
+- Clarified revenue drivers
+- Provided decision-ready strategic recommendations
 
 ---
 
-## 🚀 Future Improvements
-- Implement time-series forecasting model.
-- Build interactive dashboard (Power BI / Tableau).
-- Integrate customer segmentation analysis.
-
----
-
-## 👤 Author
-Daniel Sindunata  
-Junior Data Analyst  
+## 💡 Why This Project Matters
+Demonstrates ability to:
+- Analyze messy marketplace data
+- Adapt to data constraints
+- Translate analysis into strategic clarity
+- Communicate with non-technical stakeholders
